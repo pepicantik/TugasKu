@@ -21,6 +21,7 @@ export default function TaskList() {
         })
     }, []);
 
+    //untuk button edit
     const handleEdit = async (task) => {
         const newTitle = prompt("Masukkan judul tugas baru:", task.title);
 
@@ -42,6 +43,7 @@ export default function TaskList() {
         }
     };
 
+    //untuk button delete
     const handleDelete = async (id) => {
         const confirmDelete = confirm("Yakin ingin menghapus tugas ini?")
 

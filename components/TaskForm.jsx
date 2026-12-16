@@ -16,7 +16,8 @@ export default function TaskForm({ onTaskAdd, editTask, onTaskUpdate, onCancelEd
             setPriority(editTask.priority);
         }
     }, [editTask]);
-    
+
+    //untuk button submit
     const handleSubmit = async (e) => {
         e.preventDefault();
 
@@ -49,6 +50,7 @@ export default function TaskForm({ onTaskAdd, editTask, onTaskUpdate, onCancelEd
         }
     };
 
+    //untuk button cancel
     const handleCancel = () => {
         setTitle("");
         setDescription("");
